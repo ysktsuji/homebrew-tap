@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "super-engineering" do
-  version "88a77f29"
-  sha256 "3069f7fe93e67f943020ba059ede4fe79371405ce3cce19ea5df5b621f4b3659"
+  version "d4a72259"
+  sha256 "813c1c664fc0b025819d42036904f53302a49cad387bd8f511ad1ff4ffed15fd"
 
   url "https://releases.super.engineering/nightly/super.engineering-nightly-#{version}-arm64.dmg"
   name "super.engineering"
